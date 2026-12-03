@@ -15,10 +15,21 @@ A visual reference for understanding Git, managing project history and collabora
 | [Ignoring files (.gitignore)](concepts/gitignore.md) | Keep local-only or generated files out of new commits. |
 | [Moving and removing files](concepts/moving-and-removing-files.md) | Change file names or remove files without confusing Git’s saved history. |
 
+## Branches & integration
+
+| Concept | What you will find |
+|---|---|
+| [Branches](concepts/branches.md) | Work on separate changes without moving the main branch. |
+| [Merging](concepts/merging.md) | Bring another branch’s work into the branch you are on. |
+| [Merge conflicts](concepts/merge-conflicts.md) | Choose the final content when Git cannot combine changes safely. |
+| [Rebasing](concepts/rebasing.md) | Move the starting point of your work without moving the other branch. |
+| [Squashing](concepts/squashing.md) | Combine several small changes into one meaningful commit. |
+| [Stashing](concepts/stashing.md) | Put unfinished edits aside temporarily, then bring them back. |
+
 ## Roadmap
 
 - [x] Foundations — eight concept pages
-- [ ] Branches & integration
+- [x] Branches & integration — six concept pages
 - [ ] Remotes & GitHub
 - [ ] History & investigation
 - [ ] Undo & recovery
