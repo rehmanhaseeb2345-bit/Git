@@ -40,12 +40,21 @@ A visual reference for understanding Git, managing project history and collabora
 | [Branch rules & checks](concepts/branch-protection.md) | Understand the gates a change must pass before reaching main. |
 | [Issues & releases](concepts/issues-and-releases.md) | Track work, then mark and publish a version of the project. |
 
+## History & investigation
+
+| Concept | What you will find |
+|---|---|
+| [Searching history](concepts/searching-history.md) | Find the exact saved change instead of reading every commit. |
+| [Blame & shortlog](concepts/blame-and-shortlog.md) | Find the history behind a line of code, or see who contributed. |
+| [Bisect](concepts/bisect.md) | Find the first bad commit without testing every saved version. |
+| [Tags](concepts/tags.md) | Give an important saved version a name that stays in place. |
+
 ## Roadmap
 
 - [x] Foundations — eight concept pages
 - [x] Branches & integration — six concept pages
 - [x] Remotes & GitHub — nine concept pages
-- [ ] History & investigation
+- [x] History & investigation — four concept pages
 - [ ] Undo & recovery
 - [ ] Practical guides & reference
 - [ ] Final integration and offline companion

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6Z" fill="#52667A"/></marker></defs>
+<rect x="1" y="1" width="998" height="308" rx="16" fill="#F0F5F9" stroke="#CBD9E5" stroke-width="1.7"/>
+<text x="24" y="29" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#52667A" text-anchor="start">BISECT  /  NARROW THE CANDIDATE RANGE</text>
+<text x="385" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">A</text>
+<text x="461" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">B</text>
+<text x="537" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">C</text>
+<text x="613" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">D</text>
+<text x="689" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">E</text>
+<text x="765" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">F</text>
+<text x="841" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">G</text>
+<text x="917" y="65" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="middle">H</text>
+<text x="25" y="97" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="start">Start</text>
+<text x="25" y="117" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">A works; H fails</text>
+<path d="M385 102 L917 102" fill="none" stroke="#CBD9E5" stroke-width="2.5"/>
+<circle cx="385" cy="102" r="13" fill="#087E87"/>
+<circle cx="461" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="537" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="613" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="689" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="765" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="841" cy="102" r="13" fill="#A9B9C8"/>
+<circle cx="917" cy="102" r="13" fill="#B7651C"/>
+<text x="25" y="151" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="start">Test D</text>
+<text x="25" y="171" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">D works</text>
+<path d="M385 156 L917 156" fill="none" stroke="#CBD9E5" stroke-width="2.5"/>
+<circle cx="385" cy="156" r="13" fill="#D7E0E8"/>
+<circle cx="461" cy="156" r="13" fill="#D7E0E8"/>
+<circle cx="537" cy="156" r="13" fill="#D7E0E8"/>
+<circle cx="613" cy="156" r="13" fill="#087E87"/>
+<circle cx="689" cy="156" r="13" fill="#A9B9C8"/>
+<circle cx="765" cy="156" r="13" fill="#A9B9C8"/>
+<circle cx="841" cy="156" r="13" fill="#A9B9C8"/>
+<circle cx="917" cy="156" r="13" fill="#B7651C"/>
+<text x="25" y="205" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="start">Test F</text>
+<text x="25" y="225" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">F fails</text>
+<path d="M385 210 L917 210" fill="none" stroke="#CBD9E5" stroke-width="2.5"/>
+<circle cx="385" cy="210" r="13" fill="#D7E0E8"/>
+<circle cx="461" cy="210" r="13" fill="#D7E0E8"/>
+<circle cx="537" cy="210" r="13" fill="#D7E0E8"/>
+<circle cx="613" cy="210" r="13" fill="#087E87"/>
+<circle cx="689" cy="210" r="13" fill="#A9B9C8"/>
+<circle cx="765" cy="210" r="13" fill="#B7651C"/>
+<circle cx="841" cy="210" r="13" fill="#D7E0E8"/>
+<circle cx="917" cy="210" r="13" fill="#D7E0E8"/>
+<text x="25" y="259" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="start">Test E</text>
+<text x="25" y="279" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">E works → F is first bad</text>
+<path d="M385 264 L917 264" fill="none" stroke="#CBD9E5" stroke-width="2.5"/>
+<circle cx="385" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="461" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="537" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="613" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="689" cy="264" r="13" fill="#087E87"/>
+<circle cx="765" cy="264" r="13" fill="#B7651C"/>
+<circle cx="841" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="917" cy="264" r="13" fill="#D7E0E8"/>
+<circle cx="765" cy="264" r="20" fill="none" stroke="#B7651C" stroke-width="2.5"/>
+<text x="24" y="298" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">Teal = known good   •   Orange = known bad   •   Grey = candidate or excluded</text>
+</svg>

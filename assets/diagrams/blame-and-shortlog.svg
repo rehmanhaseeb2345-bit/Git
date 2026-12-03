@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 325" width="1000" height="325"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6Z" fill="#52667A"/></marker></defs>
+<rect x="1" y="1" width="998" height="323" rx="16" fill="#F0F5F9" stroke="#CBD9E5" stroke-width="1.7"/>
+<text x="24" y="29" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#52667A" text-anchor="start">FROM A LINE OF CODE TO ITS COMMIT</text>
+<rect x="24" y="48" width="584" height="244" rx="12" fill="white" stroke="#CBD9E5" stroke-width="1.7"/>
+<text x="44" y="78" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#18344B" text-anchor="start">app.py  /  git blame</text>
+<text x="44" y="108" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#52667A" text-anchor="start">LINE</text>
+<text x="110" y="108" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#52667A" text-anchor="start">LAST CHANGE</text>
+<text x="305" y="108" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#52667A" text-anchor="start">FILE CONTENT</text>
+<rect x="39" y="125" width="554" height="31" rx="4" fill="#F6F8FA" stroke="none" stroke-width="1.7"/>
+<text x="51" y="147" font-family="Liberation Mono,sans-serif" font-size="16" font-weight="400" fill="#52667A" text-anchor="start">1</text>
+<text x="110" y="147" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#087E87" text-anchor="start">A  Sam</text>
+<text x="305" y="147" font-family="Liberation Mono,sans-serif" font-size="17" font-weight="400" fill="#18344B" text-anchor="start">def connect():</text>
+<rect x="39" y="162" width="554" height="31" rx="4" fill="#FFF0E0" stroke="none" stroke-width="1.7"/>
+<text x="51" y="184" font-family="Liberation Mono,sans-serif" font-size="16" font-weight="400" fill="#52667A" text-anchor="start">2</text>
+<text x="110" y="184" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#B7651C" text-anchor="start">C  Alex</text>
+<text x="305" y="184" font-family="Liberation Mono,sans-serif" font-size="17" font-weight="400" fill="#18344B" text-anchor="start">    timeout = 30</text>
+<rect x="39" y="199" width="554" height="31" rx="4" fill="#F6F8FA" stroke="none" stroke-width="1.7"/>
+<text x="51" y="221" font-family="Liberation Mono,sans-serif" font-size="16" font-weight="400" fill="#52667A" text-anchor="start">3</text>
+<text x="110" y="221" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#087E87" text-anchor="start">A  Sam</text>
+<text x="305" y="221" font-family="Liberation Mono,sans-serif" font-size="17" font-weight="400" fill="#18344B" text-anchor="start">    open_link()</text>
+<rect x="39" y="236" width="554" height="31" rx="4" fill="#F6F8FA" stroke="none" stroke-width="1.7"/>
+<text x="51" y="258" font-family="Liberation Mono,sans-serif" font-size="16" font-weight="400" fill="#52667A" text-anchor="start">4</text>
+<text x="110" y="258" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#345B9F" text-anchor="start">B  Sam</text>
+<text x="305" y="258" font-family="Liberation Mono,sans-serif" font-size="17" font-weight="400" fill="#18344B" text-anchor="start">    return True</text>
+<path d="M608 177 L656 177" fill="none" stroke="#52667A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="658" y="49" width="318" height="129" rx="12" fill="white" stroke="#CBD9E5" stroke-width="1.7"/>
+<text x="674" y="78" font-family="Liberation Mono,sans-serif" font-size="19" font-weight="700" fill="#B7651C" text-anchor="start">git show C</text>
+<text x="674" y="106" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#18344B" text-anchor="start">Commit C • Alex</text>
+<text x="674" y="133" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#52667A" text-anchor="start">Increase timeout</text>
+<text x="674" y="158" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">Read the reason and changes.</text>
+<rect x="658" y="191" width="318" height="101" rx="12" fill="white" stroke="#CBD9E5" stroke-width="1.7"/>
+<text x="674" y="217" font-family="Liberation Mono,sans-serif" font-size="17" font-weight="700" fill="#18344B" text-anchor="start">git shortlog -sn HEAD</text>
+<text x="674" y="246" font-family="Liberation Mono,sans-serif" font-size="18" font-weight="700" fill="#087E87" text-anchor="start">2  Sam</text>
+<text x="817" y="246" font-family="Liberation Mono,sans-serif" font-size="18" font-weight="700" fill="#B7651C" text-anchor="start">1  Alex</text>
+<text x="674" y="275" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#52667A" text-anchor="start">Counts commits, not lines.</text>
+</svg>
