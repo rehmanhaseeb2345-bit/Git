@@ -26,11 +26,25 @@ A visual reference for understanding Git, managing project history and collabora
 | [Squashing](concepts/squashing.md) | Combine several small changes into one meaningful commit. |
 | [Stashing](concepts/stashing.md) | Put unfinished edits aside temporarily, then bring them back. |
 
+## Remotes & GitHub
+
+| Concept | What you will find |
+|---|---|
+| [Remotes](concepts/remotes.md) | Know which copy of the project you are looking at. |
+| [Fetch, pull & push](concepts/fetch-pull-and-push.md) | Download, bring in or send saved changes. |
+| [GitHub repositories](concepts/github-repositories.md) | Understand the online project and who can change it. |
+| [GitHub authentication](concepts/github-authentication.md) | Prove you are allowed to connect without exposing secrets. |
+| [Pull requests](concepts/pull-requests.md) | Ask for a branch’s changes to be reviewed and included. |
+| [Forks](concepts/forks.md) | Work on your own online copy of someone else’s project. |
+| [GitHub merge methods](concepts/github-merge-methods.md) | Choose how the approved work appears in the target history. |
+| [Branch rules & checks](concepts/branch-protection.md) | Understand the gates a change must pass before reaching main. |
+| [Issues & releases](concepts/issues-and-releases.md) | Track work, then mark and publish a version of the project. |
+
 ## Roadmap
 
 - [x] Foundations — eight concept pages
 - [x] Branches & integration — six concept pages
-- [ ] Remotes & GitHub
+- [x] Remotes & GitHub — nine concept pages
 - [ ] History & investigation
 - [ ] Undo & recovery
 - [ ] Practical guides & reference
